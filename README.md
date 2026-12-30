@@ -12,11 +12,11 @@
 | Account deletion | `/delete-account/` |
 | Support | `/support/` |
 
-Очікуваний хост після створення сайту `nastolka-site`:
+Публічний хост:
 
-- `https://nastolka-site.netlify.app/privacy/`
-- `https://nastolka-site.netlify.app/delete-account/`
-- `https://nastolka-site.netlify.app/support/`
+- `https://nastolka-app.netlify.app/privacy/`
+- `https://nastolka-app.netlify.app/delete-account/`
+- `https://nastolka-app.netlify.app/support/`
 
 Якщо Netlify видасть інший піддомен, оновіть `canonical`, `sitemap.xml`, `robots.txt` і константу `kLegalSiteUrl` у грі.
 
