@@ -1,53 +1,32 @@
 <!DOCTYPE html>
-<html lang="uk" data-lang="uk">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-title-en="Community rules — Nastolka" data-title-uk="Правила спільноти — Настолка">Правила спільноти — Настолка</title>
-  <meta name="description" content="Правила онлайн-чату гри Настолка. FolioTap.">
+  <title>Community rules — Nastolka</title>
+  <meta name="description" content="Online chat rules for the Nastolka game. FolioTap.">
   <link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
   <link rel="canonical" href="https://nastolka-app.netlify.app/community/">
   <link rel="stylesheet" href="/css/styles.css">
-  <script>
-    (function () {
-      var saved = localStorage.getItem("nastolka-lang");
-      var lang = saved === "uk" || saved === "en" ? saved : ((navigator.language || "en").toLowerCase().indexOf("uk") === 0 ? "uk" : "en");
-      document.documentElement.dataset.lang = lang;
-      document.documentElement.lang = lang === "uk" ? "uk" : "en";
-    })();
-  </script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="/"><img src="/assets/icon-256.png" alt=""> <span class="i18n-uk">Настолка</span><span class="i18n-en">Nastolka</span></a>
+      <a class="brand" href="/"><img src="/assets/icon-256.png" alt=""> Nastolka</a>
       <button class="menu-btn" type="button" data-menu aria-label="Menu">☰</button>
       <nav class="nav-links">
-        <a href="/community/" aria-current="page"><span class="i18n-uk">Правила</span><span class="i18n-en">Rules</span></a>
-        <a href="/support/"><span class="i18n-uk">Підтримка</span><span class="i18n-en">Support</span></a>
+        <a href="/community/" aria-current="page">Rules</a>
+        <a href="/support/">Support</a>
       </nav>
-      <div class="lang-switch" role="group" aria-label="Language">
-        <button type="button" data-set-lang="uk">UA</button>
-        <button type="button" data-set-lang="en">EN</button>
-      </div>
     </div>
   </header>
 
   <main class="wrap">
     <div class="page-hero">
-      <h1><span class="i18n-uk">Правила спільноти</span><span class="i18n-en">Community rules</span></h1>
-      <p class="section-lead i18n-uk">Чат і реакції існують, щоб коротко поговорити з другом під час партії.</p>
-      <p class="section-lead i18n-en">Chat and reactions exist so you can talk briefly with a friend during a game.</p>
+      <h1>Community rules</h1>
+      <p class="section-lead">Chat and reactions exist so you can talk briefly with a friend during a game.</p>
     </div>
-    <article class="legal i18n-uk">
-      <ul>
-        <li>Пишіть про гру. Образи, погрози, цькування і мова ворожнечі заборонені.</li>
-        <li>Не надсилайте спам, рекламу, чужі персональні дані й посилання на шкідливі сайти.</li>
-        <li>Повідомлення бачить лише суперник у кімнаті. Якщо поведінка неприйнятна, закрийте кімнату і надішліть скаргу.</li>
-        <li>Скарга: чат у грі → «Поскаржитися», або <a href="/support/?reason=chat">форма підтримки</a>.</li>
-      </ul>
-    </article>
-    <article class="legal i18n-en">
+    <article class="legal">
       <ul>
         <li>Talk about the game. Insults, threats, harassment and hate speech are not allowed.</li>
         <li>Do not send spam, ads, another person’s personal data, or links to harmful sites.</li>

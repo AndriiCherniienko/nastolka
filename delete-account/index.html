@@ -1,99 +1,70 @@
 <!DOCTYPE html>
-<html lang="uk" data-lang="uk">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-title-en="Delete Nastolka account" data-title-uk="Видалити акаунт Настолки">Видалити акаунт Настолки</title>
-  <meta name="description" content="Видалення онлайн-акаунта Настолки і пов’язаних хмарних даних. FolioTap.">
+  <title>Delete Nastolka account</title>
+  <meta name="description" content="Delete the Nastolka online account and related cloud data. FolioTap.">
   <link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="canonical" href="https://nastolka-app.netlify.app/delete-account/">
   <link rel="stylesheet" href="/css/styles.css">
-  <script>
-    (function () {
-      var saved = localStorage.getItem("nastolka-lang");
-      var lang = saved === "uk" || saved === "en" ? saved : ((navigator.language || "en").toLowerCase().indexOf("uk") === 0 ? "uk" : "en");
-      document.documentElement.dataset.lang = lang;
-      document.documentElement.lang = lang === "uk" ? "uk" : "en";
-    })();
-  </script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="/"><img src="/assets/icon-256.png" alt=""> <span class="i18n-uk">Настолка</span><span class="i18n-en">Nastolka</span></a>
+      <a class="brand" href="/"><img src="/assets/icon-256.png" alt=""> Nastolka</a>
       <button class="menu-btn" type="button" data-menu aria-label="Menu">☰</button>
       <nav class="nav-links">
-        <a href="/privacy/"><span class="i18n-uk">Конфіденційність</span><span class="i18n-en">Privacy</span></a>
-        <a href="/delete-account/" aria-current="page"><span class="i18n-uk">Видалити акаунт</span><span class="i18n-en">Delete account</span></a>
-        <a href="/support/"><span class="i18n-uk">Підтримка</span><span class="i18n-en">Support</span></a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/delete-account/" aria-current="page">Delete account</a>
+        <a href="/support/">Support</a>
       </nav>
-      <div class="lang-switch" role="group" aria-label="Language">
-        <button type="button" data-set-lang="uk">UA</button>
-        <button type="button" data-set-lang="en">EN</button>
-      </div>
     </div>
   </header>
 
   <main class="wrap">
     <div class="page-hero">
-      <p class="muted">Настолка · FolioTap</p>
-      <h1>
-        <span class="i18n-uk">Видалити акаунт Настолки</span>
-        <span class="i18n-en">Delete your Nastolka account</span>
-      </h1>
-      <p class="section-lead i18n-uk">Тут можна видалити онлайн-акаунт і хмарні дані. Перевстановлювати гру не потрібно.</p>
-      <p class="section-lead i18n-en">Use this page to delete the online account and linked cloud data. You do not need to reinstall the game.</p>
+      <p class="muted">Nastolka · FolioTap</p>
+      <h1>Delete your Nastolka account</h1>
+      <p class="section-lead">Use this page to delete the online account and linked cloud data. You do not need to reinstall the game.</p>
     </div>
 
-    <div class="success i18n-uk">Запит отримано. Ми знайдемо профіль за ніком і видалимо акаунт.</div>
-    <div class="success i18n-en">Request received. We will find the profile by nickname and delete the account.</div>
+    <div class="success">Request received. We will find the profile by nickname and delete the account.</div>
 
     <section class="legal">
-      <h2><span class="i18n-uk">Якщо гра ще встановлена</span><span class="i18n-en">If the game is still installed</span></h2>
-      <ol class="i18n-uk">
-        <li>Відкрийте «Настолку» і зайдіть у профіль.</li>
-        <li>Натисніть «Видалити акаунт».</li>
-        <li>Підтвердіть остаточне видалення.</li>
-      </ol>
-      <ol class="i18n-en">
+      <h2>If the game is still installed</h2>
+      <ol>
         <li>Open Nastolka and go to Profile.</li>
         <li>Tap Delete account.</li>
         <li>Confirm permanent deletion.</li>
       </ol>
 
-      <h2><span class="i18n-uk">Що видаляється</span><span class="i18n-en">What deletion removes</span></h2>
-      <ul class="i18n-uk">
-        <li>анонімний акаунт входу;</li>
-        <li>нік, рейтинг і табличні показники;</li>
-        <li>ваші онлайн-кімнати;</li>
-        <li>прив’язку вашого ідентифікатора до хмарної історії партій.</li>
-      </ul>
-      <ul class="i18n-en">
+      <h2>What deletion removes</h2>
+      <ul>
         <li>the anonymous sign-in account;</li>
         <li>nickname, rating and leaderboard stats;</li>
         <li>your online rooms;</li>
         <li>your identifier on cloud match records.</li>
       </ul>
 
-      <h2><span class="i18n-uk">Що лишається на телефоні</span><span class="i18n-en">What stays on the phone</span></h2>
-      <p class="i18n-uk">Локальні партії, архів і налаштування лишаються на пристрої, доки ви не видалите застосунок. Видалення акаунта не стирає офлайн-гру.</p>
-      <p class="i18n-en">Local games, the archive and settings stay on the device until you uninstall the app. Account deletion does not wipe offline play.</p>
+      <h2>What stays on the phone</h2>
+      <p>Local games, the archive and settings stay on the device until you uninstall the app. Account deletion does not wipe offline play.</p>
     </section>
 
     <form class="panel" name="delete-account" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/delete-account/?success=1">
       <input type="hidden" name="form-name" value="delete-account">
+      <input type="hidden" name="subject" value="Nastolka account deletion">
       <p hidden><label>Bot <input name="bot-field"></label></p>
-      <h2><span class="i18n-uk">Запит без застосунку</span><span class="i18n-en">Request without the app</span></h2>
-      <p class="muted i18n-uk">Онлайн-акаунт анонімний, тож email для входу немає. Вкажіть нік із профілю або таблиці лідерів.</p>
-      <p class="muted i18n-en">The online account is anonymous, so there is no sign-in email. Enter the nickname from the profile or leaderboard.</p>
-      <label for="nickname"><span class="i18n-uk">Нік</span><span class="i18n-en">Nickname</span></label>
-      <input id="nickname" name="nickname" required minlength="3" maxlength="20" autocomplete="off">
-      <label for="details"><span class="i18n-uk">Додаткові деталі</span><span class="i18n-en">Extra details</span></label>
+      <h2>Request without the app</h2>
+      <p class="muted">The online account is anonymous, so there is no sign-in email. Enter the nickname from the profile or leaderboard.</p>
+      <label for="name">Nickname</label>
+      <input id="name" name="name" required minlength="3" maxlength="20" autocomplete="nickname">
+      <label for="details">Extra details</label>
       <textarea id="details" name="details" maxlength="1000" placeholder="Game, last opponent, date"></textarea>
-      <label for="email"><span class="i18n-uk">Email для відповіді, якщо є</span><span class="i18n-en">Reply email, if you have one</span></label>
+      <label for="email">Reply email, if you have one</label>
       <input id="email" name="email" type="email" autocomplete="email">
-      <p style="margin-top:16px"><button class="btn" type="submit"><span class="i18n-uk">Надіслати запит</span><span class="i18n-en">Send request</span></button></p>
+      <p style="margin-top:16px"><button class="btn" type="submit">Send request</button></p>
     </form>
   </main>
 

@@ -1,111 +1,36 @@
 <!DOCTYPE html>
-<html lang="uk" data-lang="uk">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-title-en="Privacy Policy — Nastolka" data-title-uk="Політика конфіденційності — Настолка">Політика конфіденційності — Настолка</title>
-  <meta name="description" content="Політика конфіденційності гри Настолка. FolioTap.">
+  <title>Privacy Policy — Nastolka</title>
+  <meta name="description" content="Privacy policy for the Nastolka game. FolioTap.">
   <link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="canonical" href="https://nastolka-app.netlify.app/privacy/">
   <link rel="stylesheet" href="/css/styles.css">
-  <script>
-    (function () {
-      var saved = localStorage.getItem("nastolka-lang");
-      var lang = saved === "uk" || saved === "en" ? saved : ((navigator.language || "en").toLowerCase().indexOf("uk") === 0 ? "uk" : "en");
-      document.documentElement.dataset.lang = lang;
-      document.documentElement.lang = lang === "uk" ? "uk" : "en";
-    })();
-  </script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="/"><img src="/assets/icon-256.png" alt=""> <span class="i18n-uk">Настолка</span><span class="i18n-en">Nastolka</span></a>
+      <a class="brand" href="/"><img src="/assets/icon-256.png" alt=""> Nastolka</a>
       <button class="menu-btn" type="button" data-menu aria-label="Menu">☰</button>
       <nav class="nav-links">
-        <a href="/privacy/" aria-current="page"><span class="i18n-uk">Конфіденційність</span><span class="i18n-en">Privacy</span></a>
-        <a href="/delete-account/"><span class="i18n-uk">Видалити акаунт</span><span class="i18n-en">Delete account</span></a>
-        <a href="/support/"><span class="i18n-uk">Підтримка</span><span class="i18n-en">Support</span></a>
+        <a href="/privacy/" aria-current="page">Privacy</a>
+        <a href="/delete-account/">Delete account</a>
+        <a href="/support/">Support</a>
       </nav>
-      <div class="lang-switch" role="group" aria-label="Language">
-        <button type="button" data-set-lang="uk">UA</button>
-        <button type="button" data-set-lang="en">EN</button>
-      </div>
     </div>
   </header>
 
   <main class="wrap">
     <div class="page-hero">
       <p class="muted">FolioTap</p>
-      <h1><span class="i18n-uk">Політика конфіденційності</span><span class="i18n-en">Privacy Policy</span></h1>
-      <p class="muted i18n-uk">Оновлено: 30 грудня 2026. Політика стосується мобільного застосунку «Настолка» і цього сайту.</p>
-      <p class="muted i18n-en">Last updated: 30 December 2026. This policy applies to the Nastolka mobile app and this website.</p>
+      <h1>Privacy Policy</h1>
+      <p class="muted">Last updated: 30 December 2026. This policy applies to the Nastolka mobile app and this website.</p>
     </div>
 
-    <article class="legal i18n-uk">
-      <div class="notice">
-        <strong>Коротко.</strong> Локальні партії, налаштування й архів зберігаються на пристрої. Онлайн створює анонімний акаунт із ніком і рейтингом. Ми не продаємо персональні дані. У застосунку немає реклами, аналітики й трекерів. Акаунт видаляється в грі або на сторінці <a href="/delete-account/">видалення акаунта</a>.
-      </div>
-
-      <h2>1. Хто ми</h2>
-      <p>Розробник: FolioTap.<br>
-      Застосунок: Настолка (Google Play / App Store).<br>
-      Ідентифікатор: <code>com.foliotap.nastolka</code>.<br>
-      Зв’язок: <a href="/support/">форма підтримки</a>.</p>
-
-      <h2>2. Дані на пристрої</h2>
-      <p>Застосунок зберігає в приватному сховищі телефону:</p>
-      <ul>
-        <li>мову, звук, вібрацію, теми дошки й стиль фігур;</li>
-        <li>статистику локальних партій, збережені незавершені партії та архів;</li>
-        <li>кешований нік і код активної онлайн-кімнати, щоб відновити гру після обриву.</li>
-      </ul>
-      <p>Ці дані лишаються на пристрої, доки ви їх не зітрете в грі або не видалите застосунок. Кнопка «Скинути статистику» очищає лише лічильники перемог.</p>
-
-      <h2>3. Дозволи</h2>
-      <ul>
-        <li><strong>Інтернет і стан мережі</strong> — для онлайн-кімнат, профілю, рейтингу й відкриття юридичних сторінок.</li>
-        <li>Камера, мікрофон, геолокація, контакти й фото застосунку не потрібні. QR-код запрошення гра малює на екрані; друг вводить код або відкриває посилання.</li>
-      </ul>
-
-      <h2>4. Онлайн-акаунт</h2>
-      <p>Під час першого входу в онлайн застосунок створює анонімний акаунт у Supabase. Email, телефон і пароль не запитуються. З акаунтом пов’язані:</p>
-      <ul>
-        <li>внутрішній ідентифікатор і нік, який бачать суперник і таблиця лідерів;</li>
-        <li>рейтинг Ело, перемоги, поразки й нічиї в кожній грі;</li>
-        <li>записи завершених онлайн-партій: суперник, результат, кількість ходів і збережений стан дошки;</li>
-        <li>код кімнати, склад гравців і хеш пароля кімнати, якщо хост його задав;</li>
-        <li>повідомлення чату й реакції, які передаються супернику під час партії. На сервері чат не зберігається як окрема стрічка; текст іде через канал кімнати.</li>
-      </ul>
-      <p>Інфраструктуру автентифікації, бази й realtime надає Supabase. Хостинг цього сайту надає Netlify. Обидва сервіси обробляють технічні журнали запитів, зокрема IP-адресу.</p>
-
-      <h2>5. Навіщо потрібні дані</h2>
-      <ul>
-        <li>щоб зіграти онлайн із другом за кодом або посиланням;</li>
-        <li>щоб показати нік, рейтинг і таблицю лідерів;</li>
-        <li>щоб відновити кімнату після обриву зв’язку;</li>
-        <li>щоб відповісти на запит підтримки або видалення.</li>
-      </ul>
-
-      <h2>6. Кому видно дані</h2>
-      <p>Нік і рейтинг видно іншим гравцям у таблиці лідерів і супернику в кімнаті. Повідомлення чату бачить лише суперник у цій кімнаті. Ми не продаємо дані й не передаємо їх рекламним мережам.</p>
-
-      <h2>7. Зберігання і видалення</h2>
-      <p>Локальні дані живуть на пристрої. Хмарний профіль живе, доки ви його не видалите. Видалення прибирає акаунт входу, нік, рейтинг і ваші кімнати. У записах партій суперника ваш ідентифікатор замінюється порожнім значенням. Локальний архів на телефоні лишається, доки ви не видалите застосунок.</p>
-      <p>Видалити акаунт можна в грі: Профіль → Видалити акаунт. Якщо застосунок уже знято, скористайтеся <a href="/delete-account/">цією сторінкою</a>.</p>
-
-      <h2>8. Діти</h2>
-      <p>Гра розрахована на широку аудиторію настільних ігор. Онлайн-чат призначений для коротких повідомлень супернику. Якщо ви батьки і хочете видалити дані дитини, надішліть запит через підтримку.</p>
-
-      <h2>9. Сайт</h2>
-      <p>Сайт зберігає вибрану мову в браузері. Форми підтримки й видалення надсилають введені поля на Netlify, щоб ми могли відповісти.</p>
-
-      <h2>10. Зміни</h2>
-      <p>Оновлену політику публікуємо на цій сторінці з новою датою.</p>
-    </article>
-
-    <article class="legal i18n-en">
+    <article class="legal">
       <div class="notice">
         <strong>The short version.</strong> Local games, settings and the archive stay on the device. Online play creates an anonymous account with a nickname and rating. We do not sell personal data. The app has no ads, analytics or trackers. Delete the account in the game or on the <a href="/delete-account/">account deletion page</a>.
       </div>
@@ -161,7 +86,7 @@
       <p>The game is a board-game collection for a general audience. Online chat is for short messages to the opponent. Parents who want a child’s data deleted can send a request through support.</p>
 
       <h2>9. This website</h2>
-      <p>The site stores the chosen language in the browser. Support and deletion forms send the entered fields to Netlify so we can reply.</p>
+      <p>Support and deletion forms send the entered fields to Netlify so we can reply.</p>
 
       <h2>10. Changes</h2>
       <p>We publish an updated policy on this page with a new date.</p>

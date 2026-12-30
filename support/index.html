@@ -1,67 +1,54 @@
 <!DOCTYPE html>
-<html lang="uk" data-lang="uk">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-title-en="Support — Nastolka" data-title-uk="Підтримка — Настолка">Підтримка — Настолка</title>
-  <meta name="description" content="Підтримка гри Настолка і скарги на чат. FolioTap.">
+  <title>Support — Nastolka</title>
+  <meta name="description" content="Nastolka game support and chat reports. FolioTap.">
   <link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="canonical" href="https://nastolka-app.netlify.app/support/">
   <link rel="stylesheet" href="/css/styles.css">
-  <script>
-    (function () {
-      var saved = localStorage.getItem("nastolka-lang");
-      var lang = saved === "uk" || saved === "en" ? saved : ((navigator.language || "en").toLowerCase().indexOf("uk") === 0 ? "uk" : "en");
-      document.documentElement.dataset.lang = lang;
-      document.documentElement.lang = lang === "uk" ? "uk" : "en";
-    })();
-  </script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="/"><img src="/assets/icon-256.png" alt=""> <span class="i18n-uk">Настолка</span><span class="i18n-en">Nastolka</span></a>
+      <a class="brand" href="/"><img src="/assets/icon-256.png" alt=""> Nastolka</a>
       <button class="menu-btn" type="button" data-menu aria-label="Menu">☰</button>
       <nav class="nav-links">
-        <a href="/privacy/"><span class="i18n-uk">Конфіденційність</span><span class="i18n-en">Privacy</span></a>
-        <a href="/community/"><span class="i18n-uk">Правила</span><span class="i18n-en">Rules</span></a>
-        <a href="/support/" aria-current="page"><span class="i18n-uk">Підтримка</span><span class="i18n-en">Support</span></a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/community/">Rules</a>
+        <a href="/support/" aria-current="page">Support</a>
       </nav>
-      <div class="lang-switch" role="group" aria-label="Language">
-        <button type="button" data-set-lang="uk">UA</button>
-        <button type="button" data-set-lang="en">EN</button>
-      </div>
     </div>
   </header>
 
   <main class="wrap">
     <div class="page-hero">
       <p class="muted">FolioTap</p>
-      <h1><span class="i18n-uk">Підтримка</span><span class="i18n-en">Support</span></h1>
-      <p class="section-lead i18n-uk">Напишіть про гру, онлайн-кімнату або порушення в чаті. Правила спілкування зібрані на сторінці <a href="/community/">правил</a>.</p>
-      <p class="section-lead i18n-en">Write about the game, an online room, or a chat violation. Chat rules are on the <a href="/community/">community page</a>.</p>
+      <h1>Support</h1>
+      <p class="section-lead">Write about the game, an online room, or a chat violation. Chat rules are on the <a href="/community/">community page</a>.</p>
     </div>
 
-    <div class="success i18n-uk">Повідомлення надіслано. Ми відповімо, якщо ви залишили email.</div>
-    <div class="success i18n-en">Message sent. We will reply if you left an email.</div>
+    <div class="success">Message sent. We will reply if you left an email.</div>
 
     <form class="panel" name="support" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/support/?success=1">
       <input type="hidden" name="form-name" value="support">
+      <input type="hidden" name="subject" value="Nastolka support">
       <p hidden><label>Bot <input name="bot-field"></label></p>
-      <label for="topic"><span class="i18n-uk">Тема</span><span class="i18n-en">Topic</span></label>
+      <label for="name">Name</label>
+      <input id="name" name="name" maxlength="40" autocomplete="name">
+      <label for="topic">Topic</label>
       <select id="topic" name="topic">
-        <option value="game">Game / Гра</option>
-        <option value="chat">Chat report / Скарга на чат</option>
-        <option value="privacy">Privacy / Дані</option>
+        <option value="Game">Game</option>
+        <option value="Chat report">Chat report</option>
+        <option value="Privacy">Privacy</option>
       </select>
-      <label for="nickname"><span class="i18n-uk">Ваш нік, якщо є</span><span class="i18n-en">Your nickname, if any</span></label>
-      <input id="nickname" name="nickname" maxlength="20" autocomplete="off">
-      <label for="email"><span class="i18n-uk">Email для відповіді</span><span class="i18n-en">Reply email</span></label>
+      <label for="email">Reply email</label>
       <input id="email" name="email" type="email" autocomplete="email">
-      <label for="message"><span class="i18n-uk">Повідомлення</span><span class="i18n-en">Message</span></label>
+      <label for="message">Message</label>
       <textarea id="message" name="message" required maxlength="2000"></textarea>
-      <p style="margin-top:16px"><button class="btn" type="submit"><span class="i18n-uk">Надіслати</span><span class="i18n-en">Send</span></button></p>
+      <p style="margin-top:16px"><button class="btn" type="submit">Send</button></p>
     </form>
   </main>
 
@@ -74,7 +61,7 @@
   <script src="/js/main.js"></script>
   <script>
     if (new URLSearchParams(location.search).get("reason") === "chat") {
-      document.getElementById("topic").value = "chat";
+      document.getElementById("topic").value = "Chat report";
     }
   </script>
 </body>
