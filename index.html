@@ -8,14 +8,14 @@
   <link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="canonical" href="https://nastolka-app.netlify.app/">
-  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/styles.css?v=3">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap nav">
       <a class="brand" href="/"><img src="/assets/icon-256.png" alt=""> Nastolka</a>
-      <button class="menu-btn" type="button" data-menu aria-label="Menu">☰</button>
-      <nav class="nav-links">
+      <button class="menu-btn" type="button" data-menu aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+      <nav class="nav-links" id="site-nav">
         <a href="/privacy/">Privacy</a>
         <a href="/delete-account/">Delete account</a>
         <a href="/support/">Support</a>
@@ -62,6 +62,6 @@
       <span>FolioTap · 2026</span>
     </div>
   </footer>
-  <script src="/js/main.js"></script>
+  <script src="/js/main.js?v=3"></script>
 </body>
 </html>

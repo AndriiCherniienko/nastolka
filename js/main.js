@@ -2,7 +2,26 @@
   const menu = document.querySelector("[data-menu]");
   const nav = document.querySelector(".nav");
   if (menu && nav) {
-    menu.addEventListener("click", () => nav.classList.toggle("open"));
+    const setMenu = (open) => {
+      nav.classList.toggle("open", open);
+      menu.setAttribute("aria-expanded", open ? "true" : "false");
+      menu.setAttribute("aria-label", open ? "Close menu" : "Menu");
+      menu.textContent = open ? "✕" : "☰";
+    };
+
+    menu.addEventListener("click", (event) => {
+      event.stopPropagation();
+      setMenu(!nav.classList.contains("open"));
+    });
+    nav.querySelectorAll(".nav-links a").forEach((link) => {
+      link.addEventListener("click", () => setMenu(false));
+    });
+    document.addEventListener("click", (event) => {
+      if (!nav.contains(event.target)) setMenu(false);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") setMenu(false);
+    });
   }
 
   function isLocalPreview() {
