@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk" data-lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-title-en="Nastolka — privacy and support" data-title-uk="Настолка — конфіденційність і підтримка">Настолка — конфіденційність і підтримка</title>
+  <meta name="description" content="Настолка: політика конфіденційності, видалення акаунта і підтримка. FolioTap.">
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="canonical" href="https://nastolka-site.netlify.app/">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("nastolka-lang");
+      var lang = saved === "uk" || saved === "en" ? saved : ((navigator.language || "en").toLowerCase().indexOf("uk") === 0 ? "uk" : "en");
+      document.documentElement.dataset.lang = lang;
+      document.documentElement.lang = lang === "uk" ? "uk" : "en";
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/"><img src="/assets/icon-256.png" alt=""> <span class="i18n-uk">Настолка</span><span class="i18n-en">Nastolka</span></a>
+      <button class="menu-btn" type="button" data-menu aria-label="Menu">☰</button>
+      <nav class="nav-links">
+        <a href="/privacy/"><span class="i18n-uk">Конфіденційність</span><span class="i18n-en">Privacy</span></a>
+        <a href="/delete-account/"><span class="i18n-uk">Видалити акаунт</span><span class="i18n-en">Delete account</span></a>
+        <a href="/support/"><span class="i18n-uk">Підтримка</span><span class="i18n-en">Support</span></a>
+        <a href="/community/"><span class="i18n-uk">Правила</span><span class="i18n-en">Rules</span></a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-set-lang="uk">UA</button>
+        <button type="button" data-set-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="page-hero">
+      <p class="muted">FolioTap · com.foliotap.nastolka</p>
+      <h1>
+        <span class="i18n-uk">Настолка</span>
+        <span class="i18n-en">Nastolka</span>
+      </h1>
+      <p class="section-lead i18n-uk">Куточки, Чапаєв і шашки. Тут зібрані документи для магазинів: що зберігає гра, як видалити онлайн-акаунт і куди написати зі скаргою.</p>
+      <p class="section-lead i18n-en">Corners, Chapaev and checkers. This site holds the store documents: what the game stores, how to delete an online account, and where to send a report.</p>
+    </section>
+
+    <section class="hero">
+      <p class="i18n-uk"><strong>Коротко.</strong> Локальна гра працює без акаунта. Онлайн створює гостьовий профіль: нік, рейтинг і історія партій. Реклами й аналітики в застосунку немає. Акаунт можна видалити в грі або через цю сторінку.</p>
+      <p class="i18n-en"><strong>The short version.</strong> Local play works without an account. Online play creates a guest profile: nickname, rating and match history. The app has no ads or analytics. You can delete the account in the game or from this site.</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2><span class="i18n-uk">Політика</span><span class="i18n-en">Privacy</span></h2>
+        <p class="i18n-uk">Які дані лишаються на телефоні і що йде в хмару під час онлайн-партії.</p>
+        <p class="i18n-en">What stays on the phone and what goes to the cloud during an online game.</p>
+        <a class="btn" href="/privacy/"><span class="i18n-uk">Читати</span><span class="i18n-en">Read</span></a>
+      </article>
+      <article class="card">
+        <h2><span class="i18n-uk">Видалення</span><span class="i18n-en">Deletion</span></h2>
+        <p class="i18n-uk">Видаліть нік, рейтинг і хмарну історію. Локальні партії на пристрої залишаться.</p>
+        <p class="i18n-en">Delete the nickname, rating and cloud history. Local games on the device stay.</p>
+        <a class="btn" href="/delete-account/"><span class="i18n-uk">Видалити акаунт</span><span class="i18n-en">Delete account</span></a>
+      </article>
+      <article class="card">
+        <h2><span class="i18n-uk">Підтримка</span><span class="i18n-en">Support</span></h2>
+        <p class="i18n-uk">Питання щодо гри, скарги на чат і запити щодо даних.</p>
+        <p class="i18n-en">Game questions, chat reports and data requests.</p>
+        <a class="btn secondary" href="/support/"><span class="i18n-uk">Написати</span><span class="i18n-en">Contact</span></a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a href="/privacy/">Privacy</a>
+      <a href="/delete-account/">Delete account</a>
+      <a href="/support/">Support</a>
+      <span>FolioTap · 2026</span>
+    </div>
+  </footer>
+  <script src="/js/main.js"></script>
+</body>
+</html>
