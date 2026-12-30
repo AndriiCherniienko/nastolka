@@ -34,6 +34,7 @@ python3 -m http.server 4173
 2. Build command залиште порожнім.
 3. Publish directory: `.`
 4. Увімкніть сповіщення форм `support` і `delete-account`.
+5. Після деплою на формах з’явиться reCAPTCHA від Netlify. Локально її не видно.
 
 `netlify.toml` уже містить заголовки безпеки й редіректи зі старих `.html` адрес.
 

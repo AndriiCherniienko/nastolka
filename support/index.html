@@ -30,9 +30,7 @@
       <p class="section-lead">Write about the game, an online room, or a chat violation. Chat rules are on the <a href="/community/">community page</a>.</p>
     </div>
 
-    <div class="success">Message sent. We will reply if you left an email.</div>
-
-    <form class="panel" name="support" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/support/?success=1">
+    <form class="panel" name="support" method="POST" data-netlify="true" data-netlify-recaptcha="true" netlify-honeypot="bot-field" action="/support/?success=1">
       <input type="hidden" name="form-name" value="support">
       <input type="hidden" name="subject" value="Nastolka support">
       <p hidden><label>Bot <input name="bot-field"></label></p>
@@ -48,6 +46,8 @@
       <input id="email" name="email" type="email" autocomplete="email">
       <label for="message">Message</label>
       <textarea id="message" name="message" required maxlength="2000"></textarea>
+      <div class="captcha" data-netlify-recaptcha="true"></div>
+      <p class="form-error" hidden>Could not send. Please try again.</p>
       <p style="margin-top:16px"><button class="btn" type="submit">Send</button></p>
     </form>
   </main>

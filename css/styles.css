@@ -131,16 +131,33 @@ input, textarea, select {
   font: inherit;
 }
 textarea { min-height: 120px; resize: vertical; }
-.success {
-  display: none;
+.captcha { margin-top: 16px; min-height: 78px; }
+.form-error {
   margin: 12px 0 0;
-  padding: 12px 14px;
-  border-radius: 14px;
-  background: rgba(125, 206, 160, 0.12);
-  border: 1px solid rgba(125, 206, 160, 0.35);
-  color: var(--ok);
+  color: var(--rose);
 }
-.success.show { display: block; }
+.btn:disabled { opacity: 0.7; cursor: wait; }
+body.popup-open { overflow: hidden; }
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(7, 16, 31, 0.72);
+}
+.popup {
+  width: min(420px, 100%);
+  padding: 24px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+.popup h2 { margin: 0 0 10px; }
+.popup p { margin: 0 0 18px; color: var(--muted); line-height: 1.5; }
 .site-footer {
   border-top: 1px solid var(--line);
   padding: 22px 0 32px;

@@ -30,8 +30,6 @@
       <p class="section-lead">Use this page to delete the online account and linked cloud data. You do not need to reinstall the game.</p>
     </div>
 
-    <div class="success">Request received. We will find the profile by nickname and delete the account.</div>
-
     <section class="legal">
       <h2>If the game is still installed</h2>
       <ol>
@@ -52,7 +50,7 @@
       <p>Local games, the archive and settings stay on the device until you uninstall the app. Account deletion does not wipe offline play.</p>
     </section>
 
-    <form class="panel" name="delete-account" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/delete-account/?success=1">
+    <form class="panel" name="delete-account" method="POST" data-netlify="true" data-netlify-recaptcha="true" netlify-honeypot="bot-field" action="/delete-account/?success=1">
       <input type="hidden" name="form-name" value="delete-account">
       <input type="hidden" name="subject" value="Nastolka account deletion">
       <p hidden><label>Bot <input name="bot-field"></label></p>
@@ -64,6 +62,8 @@
       <textarea id="details" name="details" maxlength="1000" placeholder="Game, last opponent, date"></textarea>
       <label for="email">Reply email, if you have one</label>
       <input id="email" name="email" type="email" autocomplete="email">
+      <div class="captcha" data-netlify-recaptcha="true"></div>
+      <p class="form-error" hidden>Could not send. Please try again.</p>
       <p style="margin-top:16px"><button class="btn" type="submit">Send request</button></p>
     </form>
   </main>
