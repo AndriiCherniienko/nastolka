@@ -130,6 +130,53 @@ img { max-width: 100%; }
   border: 1px solid rgba(226, 177, 90, 0.28);
 }
 
+.table-wrap {
+  margin: 18px 0 8px;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: rgba(7, 16, 31, 0.5);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+th, td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+th {
+  color: var(--gold-2);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: rgba(19, 35, 61, 0.9);
+}
+tbody tr:last-child th,
+tbody tr:last-child td { border-bottom: 0; }
+td:first-child { font-weight: 700; }
+.tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.tag.yes {
+  background: rgba(226, 177, 90, 0.16);
+  border: 1px solid rgba(226, 177, 90, 0.4);
+  color: var(--gold-2);
+}
+.tag.no {
+  background: rgba(125, 206, 160, 0.14);
+  border: 1px solid rgba(125, 206, 160, 0.35);
+  color: var(--ok);
+}
+
 form.panel { padding: 20px; margin: 18px 0 40px; }
 label { display: block; margin: 12px 0 6px; font-weight: 700; }
 input, textarea, select {

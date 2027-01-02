@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data safety — Nastolka</title>
+  <meta name="description" content="What data Nastolka collects, shares and keeps, in plain language. FolioTap.">
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="canonical" href="https://nastolka-app.netlify.app/data-safety/">
+  <link rel="stylesheet" href="/css/styles.css?v=4">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/"><img src="/assets/icon-256.png" alt=""> Nastolka</a>
+      <button class="menu-btn" type="button" data-menu aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+      <nav class="nav-links" id="site-nav">
+        <a href="/privacy/">Privacy</a>
+        <a href="/data-safety/" aria-current="page">Data</a>
+        <a href="/terms/">Terms</a>
+        <a href="/community/">Rules</a>
+        <a href="/support/">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-hero">
+      <p class="muted">FolioTap</p>
+      <h1>Data safety</h1>
+      <p class="section-lead">A plain-language mirror of the data safety form published on Google Play. The full legal wording is in the <a href="/privacy/">privacy policy</a>.</p>
+      <p class="muted">Last updated: 1 January 2027.</p>
+    </div>
+
+    <article class="legal">
+      <div class="notice">
+        <strong>The short version.</strong> Offline play collects nothing. Online play sends a nickname, a rating and room messages to our backend. Ads are served by Google and use the Android advertising ID. There are no analytics and no crash reports. You can delete all of it in two taps.
+      </div>
+
+      <h2>What is collected</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Data</th>
+              <th>Collected</th>
+              <th>Shared</th>
+              <th>Why</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Nickname</td>
+              <td><span class="tag yes">Yes</span></td>
+              <td><span class="tag yes">Other players</span></td>
+              <td>Opponent and leaderboard display</td>
+            </tr>
+            <tr>
+              <td>Room messages and reactions</td>
+              <td><span class="tag yes">Yes</span></td>
+              <td><span class="tag yes">Opponent in that room</span></td>
+              <td>Chat during a match</td>
+            </tr>
+            <tr>
+              <td>Anonymous user ID, rating, match results</td>
+              <td><span class="tag yes">Yes</span></td>
+              <td><span class="tag no">No</span></td>
+              <td>Matchmaking and leaderboard</td>
+            </tr>
+            <tr>
+              <td>Advertising ID</td>
+              <td><span class="tag yes">Yes</span></td>
+              <td><span class="tag yes">Google</span></td>
+              <td>Serving and measuring ads</td>
+            </tr>
+            <tr>
+              <td>Approximate location</td>
+              <td><span class="tag yes">Yes, by the ad SDK</span></td>
+              <td><span class="tag yes">Google</span></td>
+              <td>Location-relevant ads</td>
+            </tr>
+            <tr>
+              <td>Purchase history (“Remove ads”)</td>
+              <td><span class="tag yes">Yes</span></td>
+              <td><span class="tag no">No</span></td>
+              <td>Restoring the ad-free entitlement</td>
+            </tr>
+            <tr>
+              <td>App and device info for diagnostics</td>
+              <td><span class="tag no">No</span></td>
+              <td><span class="tag no">No</span></td>
+              <td>No analytics or crash reporting is built in</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>What is never touched</h2>
+      <p>Camera, microphone, contacts, calendar, call logs, SMS, files, photos, audio recordings, health and fitness data, browsing history and in-app search. The app requests no permission beyond internet access, and it does not read the advertising ID itself — the Google ads library does.</p>
+
+      <h2>Where it goes</h2>
+      <ul>
+        <li><strong>Supabase</strong> — authentication, database and realtime relay for online rooms. Processes IP addresses in its request logs.</li>
+        <li><strong>Google AdMob</strong> — ad requests, impressions and clicks.</li>
+        <li><strong>Google Play Billing</strong> — the purchase and its receipt.</li>
+        <li><strong>Netlify</strong> — this website and the messages you send through the support and deletion forms.</li>
+      </ul>
+      <p>We do not sell personal data and we do not give ad networks your online profile, nickname or chat.</p>
+
+      <h2>How it is protected</h2>
+      <p>All traffic to the backend is encrypted in transit (HTTPS and wss). Room messages are relayed to the two players in that room only; they are not stored as a server-side thread. Card details never reach us — Google Play handles payment.</p>
+
+      <h2>How long it is kept and how to delete it</h2>
+      <ul>
+        <li>Local data (settings, stats, archive) stays on the device until you clear it in the game or uninstall the app.</li>
+        <li>Cloud data (account, nickname, rating, rooms) stays until you delete the account: Profile → Delete account in the game, or the <a href="/delete-account/">deletion page</a> if the app is already gone.</li>
+        <li>Deletion also clears your identifier from the opponent’s match records. Requests are handled within 30 days.</li>
+      </ul>
+
+      <h2>Not for children</h2>
+      <p>The app is not directed at children under 13 and is not enrolled in Google Play’s Family policy. Ads shown are standard AdMob ads, not child-directed ads.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a href="/community/">Rules</a>
+      <a href="/delete-account/">Delete account</a>
+      <a href="/support/">Support</a>
+      <span>FolioTap · 2027</span>
+    </div>
+  </footer>
+  <script src="/js/main.js?v=4"></script>
+</body>
+</html>

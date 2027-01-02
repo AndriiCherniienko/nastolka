@@ -2,6 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://nastolka-app.netlify.app/</loc></url>
   <url><loc>https://nastolka-app.netlify.app/privacy/</loc></url>
+  <url><loc>https://nastolka-app.netlify.app/data-safety/</loc></url>
+  <url><loc>https://nastolka-app.netlify.app/terms/</loc></url>
   <url><loc>https://nastolka-app.netlify.app/delete-account/</loc></url>
   <url><loc>https://nastolka-app.netlify.app/support/</loc></url>
   <url><loc>https://nastolka-app.netlify.app/community/</loc></url>

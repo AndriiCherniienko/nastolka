@@ -8,7 +8,7 @@
   <link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="canonical" href="https://nastolka-app.netlify.app/delete-account/">
-  <link rel="stylesheet" href="/css/styles.css?v=3">
+  <link rel="stylesheet" href="/css/styles.css?v=4">
 </head>
 <body>
   <header class="site-header">
@@ -17,8 +17,11 @@
       <button class="menu-btn" type="button" data-menu aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
       <nav class="nav-links" id="site-nav">
         <a href="/privacy/">Privacy</a>
-        <a href="/delete-account/" aria-current="page">Delete account</a>
+        <a href="/data-safety/">Data</a>
+        <a href="/terms/">Terms</a>
+        <a href="/community/">Rules</a>
         <a href="/support/">Support</a>
+        <a href="/delete-account/" aria-current="page">Delete</a>
       </nav>
     </div>
   </header>
@@ -48,6 +51,9 @@
 
       <h2>What stays on the phone</h2>
       <p>Local games, the archive and settings stay on the device until you uninstall the app. Account deletion does not wipe offline play.</p>
+
+      <h2>Purchases</h2>
+      <p>The one-time “Remove ads” purchase belongs to your Google Play account, not to this anonymous profile. Deleting the profile does not refund it and does not take it away: reinstall the game, sign in to the same Google Play account and tap Settings → Restore purchase. Refunds are requested through Google Play, not here.</p>
     </section>
 
     <form class="panel" name="delete-account" method="POST" data-netlify="true" data-netlify-recaptcha="true" netlify-honeypot="bot-field" action="/delete-account/?success=1">
@@ -70,10 +76,15 @@
 
   <footer class="site-footer">
     <div class="wrap">
+      <a href="/">Nastolka</a>
       <a href="/privacy/">Privacy</a>
+      <a href="/data-safety/">Data safety</a>
+      <a href="/terms/">Terms</a>
+      <a href="/community/">Rules</a>
       <a href="/support/">Support</a>
+      <span>FolioTap · 2027</span>
     </div>
   </footer>
-  <script src="/js/main.js?v=3"></script>
+  <script src="/js/main.js?v=4"></script>
 </body>
 </html>

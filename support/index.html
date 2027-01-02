@@ -8,7 +8,7 @@
   <link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="canonical" href="https://nastolka-app.netlify.app/support/">
-  <link rel="stylesheet" href="/css/styles.css?v=3">
+  <link rel="stylesheet" href="/css/styles.css?v=4">
 </head>
 <body>
   <header class="site-header">
@@ -17,6 +17,8 @@
       <button class="menu-btn" type="button" data-menu aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
       <nav class="nav-links" id="site-nav">
         <a href="/privacy/">Privacy</a>
+        <a href="/data-safety/">Data</a>
+        <a href="/terms/">Terms</a>
         <a href="/community/">Rules</a>
         <a href="/support/" aria-current="page">Support</a>
       </nav>
@@ -27,7 +29,7 @@
     <div class="page-hero">
       <p class="muted">FolioTap</p>
       <h1>Support</h1>
-      <p class="section-lead">Write about the game, an online room, or a chat violation. Chat rules are on the <a href="/community/">community page</a>.</p>
+      <p class="section-lead">Write about the game, an online room, a purchase or a chat violation. Reports and data requests are answered within 7 days, usually sooner. Chat rules are on the <a href="/community/">community page</a>.</p>
     </div>
 
     <form class="panel" name="support" method="POST" data-netlify="true" data-netlify-recaptcha="true" netlify-honeypot="bot-field" action="/support/?success=1">
@@ -40,7 +42,9 @@
       <select id="topic" name="topic">
         <option value="Game">Game</option>
         <option value="Chat report">Chat report</option>
+        <option value="Purchase or refund">Purchase or refund</option>
         <option value="Privacy">Privacy</option>
+        <option value="Account deletion">Account deletion</option>
       </select>
       <label for="email">Reply email</label>
       <input id="email" name="email" type="email" autocomplete="email">
@@ -54,14 +58,28 @@
 
   <footer class="site-footer">
     <div class="wrap">
+      <a href="/">Nastolka</a>
       <a href="/privacy/">Privacy</a>
+      <a href="/data-safety/">Data safety</a>
+      <a href="/terms/">Terms</a>
       <a href="/delete-account/">Delete account</a>
+      <span>FolioTap · 2027</span>
     </div>
   </footer>
-  <script src="/js/main.js?v=3"></script>
+  <script src="/js/main.js?v=4"></script>
   <script>
-    if (new URLSearchParams(location.search).get("reason") === "chat") {
-      document.getElementById("topic").value = "Chat report";
+    const aliases = {
+      chat: "Chat report",
+      privacy: "Privacy",
+      purchase: "Purchase or refund",
+      refund: "Purchase or refund",
+      deletion: "Account deletion",
+    };
+    const raw = new URLSearchParams(location.search).get("reason");
+    const value = aliases[raw] || raw;
+    const topic = document.getElementById("topic");
+    if (value && [...topic.options].some((o) => o.value === value)) {
+      topic.value = value;
     }
   </script>
 </body>

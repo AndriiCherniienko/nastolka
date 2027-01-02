@@ -58,3 +58,28 @@
   from = "/community.html"
   to = "/community/"
   status = 301
+
+[[redirects]]
+  from = "/terms"
+  to = "/terms/"
+  status = 301
+
+[[redirects]]
+  from = "/terms.html"
+  to = "/terms/"
+  status = 301
+
+[[redirects]]
+  from = "/tos"
+  to = "/terms/"
+  status = 301
+
+[[redirects]]
+  from = "/data-safety"
+  to = "/data-safety/"
+  status = 301
+
+[[redirects]]
+  from = "/data"
+  to = "/data-safety/"
+  status = 301
